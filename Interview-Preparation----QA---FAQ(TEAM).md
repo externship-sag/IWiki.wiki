@@ -9,7 +9,7 @@ Please update your interview FAQ here
 6. Database
 7. Why did you change your domain to Testing?
 
-Questions were asked during my interview session..
+Questions were asked during the interview session.
 
 1. Tell about yourself
 2. What makes you come back again to the software industry?
